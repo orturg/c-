@@ -12,3 +12,4 @@
 /Users/arturnozhenko/RiderProjects/Hello World/Hello World/obj/Debug/net10.0/Hello World.pdb
 /Users/arturnozhenko/RiderProjects/Hello World/Hello World/obj/Debug/net10.0/Hello World.genruntimeconfig.cache
 /Users/arturnozhenko/RiderProjects/Hello World/Hello World/obj/Debug/net10.0/ref/Hello World.dll
+/Users/arturnozhenko/RiderProjects/Hello World/Hello World/obj/Debug/net10.0/Hello World.sourcelink.json
